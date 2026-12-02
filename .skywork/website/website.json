@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "kind": "websiteBinding",
+  "website_id": "01a22e1d-8b15-7a9d-b1de-95457ce2a904",
+  "source_dir": ".",
+  "source_type": "react",
+  "framework": "vite",
+  "manifest_path": ".skywork/website.json",
+  "authority": "bindingHint"
+}
