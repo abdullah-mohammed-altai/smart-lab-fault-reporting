@@ -1,6 +1,5 @@
 import {
   ClipboardList,
-  Database,
   FlaskConical,
   LayoutDashboard,
   Plus,
@@ -116,6 +115,8 @@ export function SidebarContent({
             Report new fault
           </Button>
         </div>
+      </div>
+
       <div className="shrink-0 border-t border-white/10 px-5 py-4">
         <p className="text-[11px] font-medium text-slate-300">
           Smart Lab Fault Reporting
