@@ -116,23 +116,6 @@ export function SidebarContent({
             Report new fault
           </Button>
         </div>
-
-        <div className="mt-7 px-2">
-          <div className="rounded-lg border border-white/10 bg-white/[0.04] p-3.5">
-            <div className="flex items-center gap-2 text-slate-200">
-              <Database className="size-3.5 text-[#65cbd0]" aria-hidden="true" />
-              <p className="text-[11px] font-semibold uppercase tracking-[0.08em]">
-                Prototype data
-              </p>
-            </div>
-            <p className="mt-2 text-[11px] leading-5 text-slate-400">
-              Records live in memory for this session only. Refreshing the page
-              restores the sample data.
-            </p>
-          </div>
-        </div>
-      </div>
-
       <div className="shrink-0 border-t border-white/10 px-5 py-4">
         <p className="text-[11px] font-medium text-slate-300">
           Smart Lab Fault Reporting
